@@ -1,0 +1,14 @@
+{
+  "title": "Code and data for \"Counting clusters in phase snapshots of multistable oscillator populations\"",
+  "upload_type": "software",
+  "description": "Python scripts and output files that reproduce every figure, table and quoted number of the article \"Counting clusters in phase snapshots of multistable oscillator populations\": null calibration of phase-proximity graphs (spacing law, mean-degree gate); Fourier and bispectrum identities; stationary self-consistent states of the biharmonic Kuramoto model with Lorentzian frequencies (3000-quantile solver and the high-accuracy solver sc_accurate.py); mean-field simulations (bifurcation sweeps, imbalance, onset, false alarms); three-harmonic cluster states with dynamical ground truths and detector benchmarks. README.md maps each item of the paper to a script and an output file. Python 3.13; numpy 2.5.3, scipy 1.18.1, matplotlib 3.11.2, pandas 3.0.5.",
+  "creators": [
+    {"name": "Bakim, Sumeyye", "affiliation": "Department of Computer Engineering, KTO Karatay University, Konya, Turkiye"},
+    {"name": "Urlu Ozalan, Nurten", "affiliation": "Department of Computer Engineering, KTO Karatay University, Konya, Turkiye"},
+    {"name": "Gulbahce, Erdi", "affiliation": "Department of Mechatronics Engineering, KTO Karatay University, Konya, Turkiye"}
+  ],
+  "keywords": ["Kuramoto model", "biharmonic coupling", "cluster synchronization", "phase-proximity graph", "uniform spacings", "multistability", "self-consistency"],
+  "license": "MIT",
+  "access_right": "open",
+  "version": "1.0"
+}
