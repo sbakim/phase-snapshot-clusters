@@ -1,0 +1,131 @@
+{
+ "P_ge2_exact": 0.011188224105482767,
+ "P_ge2_mc": 0.011195,
+ "P_ge2_mc_se": 0.0002352623214095279,
+ "P_ge2_macro_mc": 0.01007,
+ "identity_truncation": [
+  [
+   10.393333333333333,
+   10.393641900684639,
+   2.9688969015963178e-05
+  ],
+  [
+   35.693333333333335,
+   35.697465021695415,
+   0.0001157551838460808
+  ],
+  [
+   37.32666666666667,
+   37.32101378213623,
+   0.00015144359342136076
+  ],
+  [
+   111.12,
+   111.12363828666987,
+   3.27419606719651e-05
+  ]
+ ],
+ "fourier_maxdev": 0.02205890515208095,
+ "fourier_meandev": 0.006666143558618022,
+ "homometric": [
+  {
+   "N": 100,
+   "eps_over_step": 0.5,
+   "kappa_A_mean": 1.0308,
+   "kappa_A_sd": 0.0172,
+   "kappa_B_mean": 1.0362,
+   "kappa_B_sd": 0.0273,
+   "dprime": -0.236,
+   "accuracy": 0.45
+  },
+  {
+   "N": 100,
+   "eps_over_step": 1.05,
+   "kappa_A_mean": 1.0933,
+   "kappa_A_sd": 0.0269,
+   "kappa_B_mean": 1.0455,
+   "kappa_B_sd": 0.0118,
+   "dprime": 2.3042,
+   "accuracy": 0.86
+  },
+  {
+   "N": 100,
+   "eps_over_step": 1.5,
+   "kappa_A_mean": 1.1238,
+   "kappa_A_sd": 0.0212,
+   "kappa_B_mean": 1.012,
+   "kappa_B_sd": 0.0163,
+   "dprime": 5.9139,
+   "accuracy": 0.995
+  },
+  {
+   "N": 300,
+   "eps_over_step": 0.5,
+   "kappa_A_mean": 1.0132,
+   "kappa_A_sd": 0.0074,
+   "kappa_B_mean": 1.0132,
+   "kappa_B_sd": 0.0091,
+   "dprime": 0.0041,
+   "accuracy": 0.525
+  },
+  {
+   "N": 300,
+   "eps_over_step": 1.05,
+   "kappa_A_mean": 1.09,
+   "kappa_A_sd": 0.0171,
+   "kappa_B_mean": 1.036,
+   "kappa_B_sd": 0.0051,
+   "dprime": 4.2683,
+   "accuracy": 0.96
+  },
+  {
+   "N": 300,
+   "eps_over_step": 1.5,
+   "kappa_A_mean": 1.1247,
+   "kappa_A_sd": 0.0113,
+   "kappa_B_mean": 1.0031,
+   "kappa_B_sd": 0.0039,
+   "dprime": 14.3734,
+   "accuracy": 1.0
+  },
+  {
+   "N": 500,
+   "eps_over_step": 0.5,
+   "kappa_A_mean": 1.0092,
+   "kappa_A_sd": 0.0054,
+   "kappa_B_mean": 1.0073,
+   "kappa_B_sd": 0.0036,
+   "dprime": 0.4101,
+   "accuracy": 0.57
+  },
+  {
+   "N": 500,
+   "eps_over_step": 1.05,
+   "kappa_A_mean": 1.0861,
+   "kappa_A_sd": 0.0119,
+   "kappa_B_mean": 1.0344,
+   "kappa_B_sd": 0.0034,
+   "dprime": 5.8913,
+   "accuracy": 0.985
+  },
+  {
+   "N": 500,
+   "eps_over_step": 1.5,
+   "kappa_A_mean": 1.1223,
+   "kappa_A_sd": 0.0105,
+   "kappa_B_mean": 1.0023,
+   "kappa_B_sd": 0.0028,
+   "dprime": 15.5783,
+   "accuracy": 1.0
+  }
+ ],
+ "detect_transition": {
+  "n": 11,
+  "mean": 0.057012078636510276,
+  "max": 0.13840066054468023
+ },
+ "sep_range": [
+  40.9,
+  319.0
+ ]
+}

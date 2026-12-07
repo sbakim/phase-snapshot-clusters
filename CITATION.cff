@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "Code and data for \"Counting clusters in phase snapshots of multistable oscillator populations\""
+type: software
+authors:
+  - family-names: Bakim
+    given-names: Sumeyye
+    affiliation: "KTO Karatay University"
+  - family-names: Urlu Ozalan
+    given-names: Nurten
+    affiliation: "KTO Karatay University"
+  - family-names: Gulbahce
+    given-names: Erdi
+    affiliation: "KTO Karatay University"
+version: "1.0"
+license: MIT
+keywords:
+  - Kuramoto model
+  - biharmonic coupling
+  - cluster synchronization
+  - phase-proximity graph

@@ -1,0 +1,191 @@
+{
+ "single_0.2": {
+  "acc": {
+   "graph_md": 74,
+   "H_lcv": 71,
+   "H_eps": 71,
+   "graph_md_dense": 69,
+   "harmonic": 47,
+   "mix": 47,
+   "mix20": 53
+  },
+  "ci_graph": [
+   0.846,
+   0.965
+  ],
+  "ci_kde": [
+   0.8,
+   0.94
+  ],
+  "mcnemar": [
+   6,
+   3,
+   0.508
+  ],
+  "graph_over_under": [
+   3,
+   3
+  ],
+  "kde_over_under": [
+   9,
+   0
+  ]
+ },
+ "single_0.35": {
+  "acc": {
+   "graph_md": 73,
+   "H_lcv": 71,
+   "H_eps": 71,
+   "graph_md_dense": 68,
+   "harmonic": 48,
+   "mix": 47,
+   "mix20": 53
+  },
+  "ci_graph": [
+   0.83,
+   0.957
+  ],
+  "ci_kde": [
+   0.8,
+   0.94
+  ],
+  "mcnemar": [
+   5,
+   3,
+   0.727
+  ],
+  "graph_over_under": [
+   4,
+   3
+  ],
+  "kde_over_under": [
+   9,
+   0
+  ]
+ },
+ "single_0.5": {
+  "acc": {
+   "graph_md": 71,
+   "H_lcv": 66,
+   "H_eps": 69,
+   "graph_md_dense": 68,
+   "harmonic": 51,
+   "mix": 43,
+   "mix20": 49
+  },
+  "ci_graph": [
+   0.8,
+   0.94
+  ],
+  "ci_kde": [
+   0.727,
+   0.893
+  ],
+  "mcnemar": [
+   7,
+   2,
+   0.18
+  ],
+  "graph_over_under": [
+   8,
+   1
+  ],
+  "kde_over_under": [
+   14,
+   0
+  ]
+ },
+ "freq_complete": {
+  "acc": {
+   "graph_md": 70,
+   "H_lcv": 68,
+   "H_eps": 66,
+   "graph_md_dense": 65,
+   "harmonic": 46,
+   "mix": 46,
+   "mix20": 52
+  },
+  "ci_graph": [
+   0.785,
+   0.931
+  ],
+  "ci_kde": [
+   0.756,
+   0.912
+  ],
+  "mcnemar": [
+   4,
+   2,
+   0.688
+  ],
+  "graph_over_under": [
+   3,
+   7
+  ],
+  "kde_over_under": [
+   6,
+   6
+  ]
+ },
+ "complete_0.5": {
+  "acc": {
+   "graph_md": 64,
+   "H_lcv": 63,
+   "H_eps": 62,
+   "graph_md_dense": 62,
+   "harmonic": 46,
+   "mix": 46,
+   "mix20": 52
+  },
+  "ci_graph": [
+   0.7,
+   0.873
+  ],
+  "ci_kde": [
+   0.686,
+   0.863
+  ],
+  "mcnemar": [
+   3,
+   2,
+   1.0
+  ],
+  "graph_over_under": [
+   3,
+   13
+  ],
+  "kde_over_under": [
+   6,
+   11
+  ]
+ },
+ "null40": {
+  "escaped": 3,
+  "r1_escaped": [
+   0.194,
+   0.215,
+   0.375
+  ],
+  "graph_escaped": 0.97,
+  "graph_all": [
+   0.398,
+   0.325,
+   0.475
+  ],
+  "graph_nonesc": [
+   0.351,
+   0.292,
+   0.413
+  ],
+  "harm_all": [
+   0.532,
+   0.464,
+   0.6
+  ],
+  "harm_nonesc": [
+   0.494,
+   0.435,
+   0.553
+  ]
+ }
+}
